@@ -36,6 +36,7 @@ I was named a 2024 <b>N2Women: Rising Star in Computer Networking and Communicat
   <h2>News</h2>
   <div class="homepage-panel__body">
     <ul>
+      <li>Our collaborative proposal has been selected for funding through FSU's 2026/2027 LaunchPad Funding for Collaborative Collision: Future of Intelligence program. Thankful for the support!</li>
       <li>Our recent work, “ImpactEar: Cross Activity Ground Reaction Force Estimation using Earable IMUs,” has been accepted in ACM IMWUT 2026!</li>
       <li>Our recent work, “Reliable Metal Foreign Object Detection for Mobile Wireless Charging via Harmonic Fingerprinting,” has been published in ACM MobiSys 2026!</li>
       <li>Our recent work, “A Survey of Earable Technology: Trends, Tools, and the Road Ahead,” has been published in ACM IMWUT 2026!</li>
