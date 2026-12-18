@@ -190,9 +190,6 @@ Selected Awards
   }());
 </script>
 
-<!-- <b>Invited Funding Reviewer</b>
-- Pro² Network+ Funding -->
-
 <!-- <b>Panel / Mentor / Session Chair</b>
 - 2025: Faculty Mentor, PerCom PhD Forum; Panels, WiSense Workshop; Session Chair, MobiUK -->
 
@@ -203,7 +200,6 @@ Selected Awards
 - <b>Technical Program Committee Member (Workshop):</b> ACM HumanSys (2025, 2024); ACM EarComp (2025, 2024, 2023, 2022); ACM IASA (2025); ACM MobiCom4AgeTech (2024); ACM BodySys (2025, 2024); ACM EIFCom (2024); ACM SmartWear (2023); DM-SmartHealth (2025);
 - <b>Invited Journal Reviewer:</b> Nature Communications; ACM CHI; ACM IMWUT journal (UbiComp); ACM Transactions on Sensor Networks; ACM Transactions on Internet of Things; IEEE Transactions on Mobile Computing; IEEE Internet of Things Journal; IEEE Transactions on Neural Networks and Learning Systems; IEEE Transactions on Network Science and Engineering; IEEE Pervasive Computing; IEEE Internet Computing; Journal of Ambient Intelligence and Humanized Computing; Sensors Journal; Applied Science Journal;
 - <b>Editor:</b> IEEE Pervasive Computing; MDPI Sensors - Special Issue "State of the Art in Wearable Sensors for Health Monitoring";
-- <b>Invited Funding Reviewer:</b> Pro² Network+ Funding;
 - <b>Panel/Mentor/Session Chair:</b> Faculty Mentor, PerCom Phd Forum 2025; Panels, WiSense Workshop 2025; Session chair MobiUK 2025 -->
 
 <!-- **Markdown generator**
